@@ -1,47 +1,68 @@
 {
-    "updatedAt": "2026-11-29T09:00:05.932047304Z",
+    "updatedAt": "2026-11-29T10:00:05.755208884Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
             "temperature": 8.7,
-            "measuredAt": "2026-11-29T08:00:00Z",
+            "measuredAt": "2026-11-29T09:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
                 "icon": "01n",
                 "temperature": {
-                    "actual": 6.06,
-                    "feelsLike": 4.1
+                    "actual": 3.06,
+                    "feelsLike": 3.06
                 },
                 "pressure": 1026,
-                "humidity": 45,
+                "humidity": 60,
                 "visibility": 10000,
-                "windSpeed": 2.57,
-                "windDirection": 190,
+                "windSpeed": 1.03,
+                "windDirection": 170,
                 "sunrise": 1795904768,
-                "sunset": 1795940118
+                "sunset": 1795940119
             }
         },
         {
             "site": "JUNGNANGCHEON",
             "temperature": 9.2,
-            "measuredAt": "2026-11-29T08:00:00Z",
+            "measuredAt": "2026-11-29T09:00:00Z",
             "weather": {
                 "code": 801,
                 "description": "약간의 구름이 낀 하늘",
                 "icon": "02n",
                 "temperature": {
-                    "actual": 5.99,
-                    "feelsLike": 5.99
+                    "actual": 3.96,
+                    "feelsLike": 3.96
                 },
-                "pressure": 1027,
-                "humidity": 39,
+                "pressure": 1026,
+                "humidity": 48,
                 "visibility": 10000,
                 "windSpeed": 1.03,
-                "windDirection": 290,
-                "sunrise": 1795904736,
+                "windDirection": 200,
+                "sunrise": 1795904733,
                 "sunset": 1795940070
+            }
+        },
+        {
+            "site": "TANCHEON",
+            "temperature": 14.3,
+            "measuredAt": "2026-11-29T09:00:00Z",
+            "weather": {
+                "code": 801,
+                "description": "약간의 구름이 낀 하늘",
+                "icon": "02n",
+                "temperature": {
+                    "actual": 4.03,
+                    "feelsLike": 4.03
+                },
+                "pressure": 1026,
+                "humidity": 48,
+                "visibility": 10000,
+                "windSpeed": 1.03,
+                "windDirection": 200,
+                "sunrise": 1795904725,
+                "sunset": 1795940082
             }
         },
         {
@@ -53,35 +74,14 @@
                 "description": "약간의 구름이 낀 하늘",
                 "icon": "02n",
                 "temperature": {
-                    "actual": 6.03,
-                    "feelsLike": 6.03
+                    "actual": 4.03,
+                    "feelsLike": 4.03
                 },
-                "pressure": 1027,
-                "humidity": 39,
+                "pressure": 1026,
+                "humidity": 48,
                 "visibility": 10000,
                 "windSpeed": 1.03,
-                "windDirection": 290,
-                "sunrise": 1795904725,
-                "sunset": 1795940082
-            }
-        },
-        {
-            "site": "TANCHEON",
-            "temperature": 13.9,
-            "measuredAt": "2026-11-29T07:00:00Z",
-            "weather": {
-                "code": 801,
-                "description": "약간의 구름이 낀 하늘",
-                "icon": "02n",
-                "temperature": {
-                    "actual": 6.03,
-                    "feelsLike": 6.03
-                },
-                "pressure": 1027,
-                "humidity": 39,
-                "visibility": 10000,
-                "windSpeed": 1.03,
-                "windDirection": 290,
+                "windDirection": 200,
                 "sunrise": 1795904725,
                 "sunset": 1795940082
             }
