@@ -1,47 +1,68 @@
 {
-    "updatedAt": "2026-12-03T07:00:13.788077098Z",
+    "updatedAt": "2026-12-03T08:00:13.950324133Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
-            "temperature": 9.9,
-            "measuredAt": "2026-12-03T06:00:00Z",
+            "temperature": 9.8,
+            "measuredAt": "2026-12-03T07:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
                 "icon": "01d",
                 "temperature": {
-                    "actual": 13.01,
-                    "feelsLike": 11.44
+                    "actual": 11.06,
+                    "feelsLike": 9.42
                 },
                 "pressure": 1021,
-                "humidity": 41,
+                "humidity": 46,
                 "visibility": 10000,
-                "windSpeed": 4.63,
-                "windDirection": 300,
+                "windSpeed": 5.66,
+                "windDirection": 310,
                 "sunrise": 1796250596,
-                "sunset": 1796285668
+                "sunset": 1796285666
             }
         },
         {
             "site": "JUNGNANGCHEON",
-            "temperature": 13.4,
-            "measuredAt": "2026-12-03T06:00:00Z",
+            "temperature": 13.5,
+            "measuredAt": "2026-12-03T07:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
                 "icon": "01d",
                 "temperature": {
-                    "actual": 12.08,
-                    "feelsLike": 10.39
+                    "actual": 11.95,
+                    "feelsLike": 10.17
                 },
-                "pressure": 1020,
-                "humidity": 40,
+                "pressure": 1021,
+                "humidity": 37,
                 "visibility": 10000,
-                "windSpeed": 2.57,
-                "windDirection": 290,
+                "windSpeed": 5.14,
+                "windDirection": 320,
                 "sunrise": 1796250562,
                 "sunset": 1796285618
+            }
+        },
+        {
+            "site": "TANCHEON",
+            "temperature": 15.6,
+            "measuredAt": "2026-12-03T07:00:00Z",
+            "weather": {
+                "code": 800,
+                "description": "맑음",
+                "icon": "01d",
+                "temperature": {
+                    "actual": 12.09,
+                    "feelsLike": 10.32
+                },
+                "pressure": 1021,
+                "humidity": 37,
+                "visibility": 10000,
+                "windSpeed": 5.14,
+                "windDirection": 320,
+                "sunrise": 1796250553,
+                "sunset": 1796285630
             }
         },
         {
@@ -53,35 +74,14 @@
                 "description": "맑음",
                 "icon": "01d",
                 "temperature": {
-                    "actual": 12.12,
-                    "feelsLike": 10.43
+                    "actual": 12.09,
+                    "feelsLike": 10.32
                 },
-                "pressure": 1020,
-                "humidity": 40,
+                "pressure": 1021,
+                "humidity": 37,
                 "visibility": 10000,
-                "windSpeed": 2.57,
-                "windDirection": 290,
-                "sunrise": 1796250553,
-                "sunset": 1796285630
-            }
-        },
-        {
-            "site": "TANCHEON",
-            "temperature": 15.3,
-            "measuredAt": "2026-12-03T05:00:00Z",
-            "weather": {
-                "code": 800,
-                "description": "맑음",
-                "icon": "01d",
-                "temperature": {
-                    "actual": 12.12,
-                    "feelsLike": 10.43
-                },
-                "pressure": 1020,
-                "humidity": 40,
-                "visibility": 10000,
-                "windSpeed": 2.57,
-                "windDirection": 290,
+                "windSpeed": 5.14,
+                "windDirection": 320,
                 "sunrise": 1796250553,
                 "sunset": 1796285630
             }
