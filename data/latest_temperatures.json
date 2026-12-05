@@ -1,47 +1,68 @@
 {
-    "updatedAt": "2026-12-04T23:59:59.987894141Z",
+    "updatedAt": "2026-12-05T01:00:00.065646946Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
             "temperature": 9.7,
-            "measuredAt": "2026-12-04T23:00:00Z",
+            "measuredAt": "2026-12-05T00:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
                 "icon": "01d",
                 "temperature": {
-                    "actual": 8.06,
-                    "feelsLike": 5.83
+                    "actual": 8.01,
+                    "feelsLike": 5.5
                 },
-                "pressure": 1018,
+                "pressure": 1017,
                 "humidity": 81,
                 "visibility": 10000,
-                "windSpeed": 3.6,
-                "windDirection": 120,
+                "windSpeed": 4.12,
+                "windDirection": 100,
                 "sunrise": 1796423505,
-                "sunset": 1796458452
+                "sunset": 1796458454
             }
         },
         {
             "site": "JUNGNANGCHEON",
             "temperature": 11.0,
-            "measuredAt": "2026-12-04T23:00:00Z",
+            "measuredAt": "2026-12-05T00:00:00Z",
             "weather": {
                 "code": 701,
                 "description": "박무",
                 "icon": "50d",
                 "temperature": {
-                    "actual": 7.08,
-                    "feelsLike": 4.35
+                    "actual": 8.02,
+                    "feelsLike": 7.35
                 },
-                "pressure": 1018,
-                "humidity": 76,
+                "pressure": 1017,
+                "humidity": 71,
                 "visibility": 9000,
-                "windSpeed": 4.12,
-                "windDirection": 190,
+                "windSpeed": 1.54,
+                "windDirection": 180,
                 "sunrise": 1796423471,
                 "sunset": 1796458404
+            }
+        },
+        {
+            "site": "TANCHEON",
+            "temperature": 13.3,
+            "measuredAt": "2026-12-05T00:00:00Z",
+            "weather": {
+                "code": 701,
+                "description": "박무",
+                "icon": "50d",
+                "temperature": {
+                    "actual": 8.03,
+                    "feelsLike": 7.36
+                },
+                "pressure": 1017,
+                "humidity": 71,
+                "visibility": 9000,
+                "windSpeed": 1.54,
+                "windDirection": 180,
+                "sunrise": 1796423462,
+                "sunset": 1796458416
             }
         },
         {
@@ -53,35 +74,14 @@
                 "description": "박무",
                 "icon": "50d",
                 "temperature": {
-                    "actual": 7.06,
-                    "feelsLike": 4.33
+                    "actual": 8.03,
+                    "feelsLike": 7.36
                 },
-                "pressure": 1018,
-                "humidity": 76,
+                "pressure": 1017,
+                "humidity": 71,
                 "visibility": 9000,
-                "windSpeed": 4.12,
-                "windDirection": 190,
-                "sunrise": 1796423462,
-                "sunset": 1796458416
-            }
-        },
-        {
-            "site": "TANCHEON",
-            "temperature": 13.6,
-            "measuredAt": "2026-12-04T22:00:00Z",
-            "weather": {
-                "code": 701,
-                "description": "박무",
-                "icon": "50d",
-                "temperature": {
-                    "actual": 7.06,
-                    "feelsLike": 4.33
-                },
-                "pressure": 1018,
-                "humidity": 76,
-                "visibility": 9000,
-                "windSpeed": 4.12,
-                "windDirection": 190,
+                "windSpeed": 1.54,
+                "windDirection": 180,
                 "sunrise": 1796423462,
                 "sunset": 1796458416
             }
