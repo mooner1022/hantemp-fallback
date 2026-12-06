@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-06T16:19:03.003991328Z",
+    "updatedAt": "2026-12-06T17:00:03.498493172Z",
     "dataCount": 4,
     "temperatures": [
         {
@@ -7,14 +7,14 @@
             "temperature": 9.7,
             "measuredAt": "2026-12-06T16:00:00Z",
             "weather": {
-                "code": 500,
-                "description": "실 비",
-                "icon": "10n",
+                "code": 803,
+                "description": "튼구름",
+                "icon": "04n",
                 "temperature": {
                     "actual": 13.06,
                     "feelsLike": 12.28
                 },
-                "pressure": 1017,
+                "pressure": 1016,
                 "humidity": 71,
                 "visibility": 10000,
                 "windSpeed": 4.63,
@@ -28,19 +28,19 @@
             "temperature": 11.5,
             "measuredAt": "2026-12-06T16:00:00Z",
             "weather": {
-                "code": 804,
-                "description": "온흐림",
+                "code": 803,
+                "description": "튼구름",
                 "icon": "04n",
                 "temperature": {
-                    "actual": 12.97,
-                    "feelsLike": 12.31
+                    "actual": 13.02,
+                    "feelsLike": 12.13
                 },
                 "pressure": 1017,
-                "humidity": 76,
+                "humidity": 67,
                 "visibility": 10000,
-                "windSpeed": 6.03,
-                "windDirection": 83,
-                "sunrise": 1796596378,
+                "windSpeed": 1.54,
+                "windDirection": 100,
+                "sunrise": 1796596375,
                 "sunset": 1796631198
             }
         },
@@ -49,18 +49,18 @@
             "temperature": 13.9,
             "measuredAt": "2026-12-06T16:00:00Z",
             "weather": {
-                "code": 500,
-                "description": "실 비",
-                "icon": "10n",
+                "code": 803,
+                "description": "튼구름",
+                "icon": "04n",
                 "temperature": {
-                    "actual": 12.95,
-                    "feelsLike": 12.26
+                    "actual": 13.06,
+                    "feelsLike": 12.17
                 },
-                "pressure": 1017,
-                "humidity": 75,
+                "pressure": 1016,
+                "humidity": 67,
                 "visibility": 10000,
-                "windSpeed": 5.59,
-                "windDirection": 80,
+                "windSpeed": 1.54,
+                "windDirection": 100,
                 "sunrise": 1796596366,
                 "sunset": 1796631210
             }
@@ -70,18 +70,18 @@
             "temperature": 13.8,
             "measuredAt": "2026-12-06T15:00:00Z",
             "weather": {
-                "code": 500,
-                "description": "실 비",
-                "icon": "10n",
+                "code": 803,
+                "description": "튼구름",
+                "icon": "04n",
                 "temperature": {
-                    "actual": 12.95,
-                    "feelsLike": 12.26
+                    "actual": 13.06,
+                    "feelsLike": 12.17
                 },
-                "pressure": 1017,
-                "humidity": 75,
+                "pressure": 1016,
+                "humidity": 67,
                 "visibility": 10000,
-                "windSpeed": 5.59,
-                "windDirection": 80,
+                "windSpeed": 1.54,
+                "windDirection": 100,
                 "sunrise": 1796596366,
                 "sunset": 1796631210
             }
