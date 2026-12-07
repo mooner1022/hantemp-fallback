@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-07T20:19:04.890066091Z",
+    "updatedAt": "2026-12-07T21:00:05.112366806Z",
     "dataCount": 4,
     "temperatures": [
         {
@@ -7,20 +7,20 @@
             "temperature": 8.9,
             "measuredAt": "2026-12-07T20:00:00Z",
             "weather": {
-                "code": 300,
-                "description": "가벼운 안개비",
-                "icon": "09n",
+                "code": 804,
+                "description": "온흐림",
+                "icon": "04n",
                 "temperature": {
-                    "actual": 6.01,
-                    "feelsLike": 3.33
+                    "actual": 6.06,
+                    "feelsLike": 3.39
                 },
-                "pressure": 1013,
+                "pressure": 1014,
                 "humidity": 100,
-                "visibility": 4000,
+                "visibility": 5000,
                 "windSpeed": 3.6,
-                "windDirection": 350,
+                "windDirection": 330,
                 "sunrise": 1796682860,
-                "sunset": 1796717648
+                "sunset": 1796717646
             }
         },
         {
@@ -28,18 +28,18 @@
             "temperature": 12.0,
             "measuredAt": "2026-12-07T20:00:00Z",
             "weather": {
-                "code": 804,
-                "description": "온흐림",
-                "icon": "04n",
+                "code": 500,
+                "description": "실 비",
+                "icon": "10n",
                 "temperature": {
-                    "actual": 6.01,
-                    "feelsLike": 4.08
+                    "actual": 7.91,
+                    "feelsLike": 6.7
                 },
                 "pressure": 1014,
-                "humidity": 92,
+                "humidity": 93,
                 "visibility": 10000,
-                "windSpeed": 2.52,
-                "windDirection": 31,
+                "windSpeed": 2.06,
+                "windDirection": 350,
                 "sunrise": 1796682826,
                 "sunset": 1796717598
             }
@@ -53,14 +53,14 @@
                 "description": "온흐림",
                 "icon": "04n",
                 "temperature": {
-                    "actual": 8.95,
-                    "feelsLike": 7.66
+                    "actual": 8.09,
+                    "feelsLike": 6.91
                 },
                 "pressure": 1014,
-                "humidity": 91,
+                "humidity": 93,
                 "visibility": 10000,
-                "windSpeed": 2.39,
-                "windDirection": 32,
+                "windSpeed": 2.06,
+                "windDirection": 350,
                 "sunrise": 1796682817,
                 "sunset": 1796717611
             }
@@ -74,14 +74,14 @@
                 "description": "온흐림",
                 "icon": "04n",
                 "temperature": {
-                    "actual": 8.95,
-                    "feelsLike": 7.66
+                    "actual": 8.09,
+                    "feelsLike": 6.91
                 },
                 "pressure": 1014,
-                "humidity": 91,
+                "humidity": 93,
                 "visibility": 10000,
-                "windSpeed": 2.39,
-                "windDirection": 32,
+                "windSpeed": 2.06,
+                "windDirection": 350,
                 "sunrise": 1796682817,
                 "sunset": 1796717611
             }
