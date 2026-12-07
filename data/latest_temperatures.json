@@ -1,47 +1,68 @@
 {
-    "updatedAt": "2026-12-07T16:02:21.105408230Z",
+    "updatedAt": "2026-12-07T16:19:04.730383923Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
             "temperature": 8.9,
-            "measuredAt": "2026-12-07T15:00:00Z",
+            "measuredAt": "2026-12-07T16:00:00Z",
             "weather": {
                 "code": 300,
                 "description": "가벼운 안개비",
                 "icon": "09n",
                 "temperature": {
                     "actual": 7.06,
-                    "feelsLike": 4.61
+                    "feelsLike": 3.85
                 },
-                "pressure": 1012,
+                "pressure": 1013,
                 "humidity": 100,
-                "visibility": 6000,
-                "windSpeed": 3.6,
-                "windDirection": 340,
+                "visibility": 5000,
+                "windSpeed": 5.14,
+                "windDirection": 360,
                 "sunrise": 1796682860,
                 "sunset": 1796717646
             }
         },
         {
             "site": "JUNGNANGCHEON",
-            "temperature": 12.3,
-            "measuredAt": "2026-12-07T15:00:00Z",
+            "temperature": 12.2,
+            "measuredAt": "2026-12-07T16:00:00Z",
             "weather": {
-                "code": 500,
-                "description": "실 비",
-                "icon": "10n",
+                "code": 804,
+                "description": "온흐림",
+                "icon": "04n",
                 "temperature": {
-                    "actual": 7.96,
-                    "feelsLike": 6.76
+                    "actual": 7.01,
+                    "feelsLike": 5.21
                 },
                 "pressure": 1013,
                 "humidity": 93,
-                "visibility": 9000,
-                "windSpeed": 2.06,
-                "windDirection": 360,
+                "visibility": 10000,
+                "windSpeed": 2.59,
+                "windDirection": 25,
                 "sunrise": 1796682826,
                 "sunset": 1796717598
+            }
+        },
+        {
+            "site": "TANCHEON",
+            "temperature": 14.1,
+            "measuredAt": "2026-12-07T16:00:00Z",
+            "weather": {
+                "code": 804,
+                "description": "온흐림",
+                "icon": "04n",
+                "temperature": {
+                    "actual": 8.95,
+                    "feelsLike": 7.59
+                },
+                "pressure": 1013,
+                "humidity": 92,
+                "visibility": 10000,
+                "windSpeed": 2.49,
+                "windDirection": 31,
+                "sunrise": 1796682817,
+                "sunset": 1796717611
             }
         },
         {
@@ -49,39 +70,18 @@
             "temperature": 14.4,
             "measuredAt": "2026-12-07T15:00:00Z",
             "weather": {
-                "code": 500,
-                "description": "실 비",
-                "icon": "10n",
+                "code": 804,
+                "description": "온흐림",
+                "icon": "04n",
                 "temperature": {
-                    "actual": 8.09,
-                    "feelsLike": 6.91
+                    "actual": 8.95,
+                    "feelsLike": 7.59
                 },
-                "pressure": 1012,
-                "humidity": 93,
-                "visibility": 9000,
-                "windSpeed": 2.06,
-                "windDirection": 360,
-                "sunrise": 1796682817,
-                "sunset": 1796717611
-            }
-        },
-        {
-            "site": "TANCHEON",
-            "temperature": 14.6,
-            "measuredAt": "2026-12-07T14:00:00Z",
-            "weather": {
-                "code": 500,
-                "description": "실 비",
-                "icon": "10n",
-                "temperature": {
-                    "actual": 8.09,
-                    "feelsLike": 6.91
-                },
-                "pressure": 1012,
-                "humidity": 93,
-                "visibility": 9000,
-                "windSpeed": 2.06,
-                "windDirection": 360,
+                "pressure": 1013,
+                "humidity": 92,
+                "visibility": 10000,
+                "windSpeed": 2.49,
+                "windDirection": 31,
                 "sunrise": 1796682817,
                 "sunset": 1796717611
             }
