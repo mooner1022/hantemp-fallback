@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-07T04:19:04.004168641Z",
+    "updatedAt": "2026-12-07T05:00:04.711925809Z",
     "dataCount": 4,
     "temperatures": [
         {
@@ -7,14 +7,14 @@
             "temperature": 9.2,
             "measuredAt": "2026-12-07T04:00:00Z",
             "weather": {
-                "code": 502,
-                "description": "강한 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
                     "actual": 11.06,
                     "feelsLike": 10.83
                 },
-                "pressure": 1012,
+                "pressure": 1011,
                 "humidity": 100,
                 "visibility": 10000,
                 "windSpeed": 1.54,
@@ -28,19 +28,19 @@
             "temperature": 12.0,
             "measuredAt": "2026-12-07T04:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 10.97,
-                    "feelsLike": 10.39
+                    "actual": 11.02,
+                    "feelsLike": 10.61
                 },
-                "pressure": 1014,
-                "humidity": 87,
+                "pressure": 1012,
+                "humidity": 93,
                 "visibility": 10000,
-                "windSpeed": 2.78,
-                "windDirection": 63,
-                "sunrise": 1796596377,
+                "windSpeed": 2.06,
+                "windDirection": 360,
+                "sunrise": 1796596375,
                 "sunset": 1796631198
             }
         },
@@ -49,19 +49,19 @@
             "temperature": 14.3,
             "measuredAt": "2026-12-07T04:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 10.91,
-                    "feelsLike": 10.3
+                    "actual": 11.06,
+                    "feelsLike": 10.65
                 },
-                "pressure": 1014,
-                "humidity": 86,
+                "pressure": 1012,
+                "humidity": 93,
                 "visibility": 10000,
-                "windSpeed": 3.03,
-                "windDirection": 58,
-                "sunrise": 1796596365,
+                "windSpeed": 2.06,
+                "windDirection": 360,
+                "sunrise": 1796596366,
                 "sunset": 1796631210
             }
         },
@@ -70,19 +70,19 @@
             "temperature": 13.9,
             "measuredAt": "2026-12-07T03:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 10.91,
-                    "feelsLike": 10.3
+                    "actual": 11.06,
+                    "feelsLike": 10.65
                 },
-                "pressure": 1014,
-                "humidity": 86,
+                "pressure": 1012,
+                "humidity": 93,
                 "visibility": 10000,
-                "windSpeed": 3.03,
-                "windDirection": 58,
-                "sunrise": 1796596365,
+                "windSpeed": 2.06,
+                "windDirection": 360,
+                "sunrise": 1796596366,
                 "sunset": 1796631210
             }
         }
