@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-08T05:19:05.473094859Z",
+    "updatedAt": "2026-12-08T06:00:06.400178254Z",
     "dataCount": 4,
     "temperatures": [
         {
@@ -7,20 +7,20 @@
             "temperature": 9.1,
             "measuredAt": "2026-12-08T05:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 7.05,
-                    "feelsLike": 4.07
+                    "actual": 7.01,
+                    "feelsLike": 4.02
                 },
                 "pressure": 1016,
                 "humidity": 100,
-                "visibility": 4000,
+                "visibility": 6000,
                 "windSpeed": 4.63,
-                "windDirection": 340,
-                "sunrise": 1796682861,
-                "sunset": 1796717648
+                "windDirection": 360,
+                "sunrise": 1796682860,
+                "sunset": 1796717647
             }
         },
         {
@@ -32,14 +32,14 @@
                 "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 7.01,
-                    "feelsLike": 5.16
+                    "actual": 7.96,
+                    "feelsLike": 6.36
                 },
-                "pressure": 1016,
-                "humidity": 93,
-                "visibility": 10000,
-                "windSpeed": 2.66,
-                "windDirection": 38,
+                "pressure": 1017,
+                "humidity": 100,
+                "visibility": 4000,
+                "windSpeed": 2.57,
+                "windDirection": 360,
                 "sunrise": 1796682826,
                 "sunset": 1796717598
             }
@@ -53,14 +53,14 @@
                 "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 8.95,
-                    "feelsLike": 7.4
+                    "actual": 8.09,
+                    "feelsLike": 6.51
                 },
                 "pressure": 1016,
-                "humidity": 93,
-                "visibility": 10000,
-                "windSpeed": 2.76,
-                "windDirection": 40,
+                "humidity": 100,
+                "visibility": 4000,
+                "windSpeed": 2.57,
+                "windDirection": 360,
                 "sunrise": 1796682817,
                 "sunset": 1796717611
             }
@@ -74,14 +74,14 @@
                 "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 8.95,
-                    "feelsLike": 7.4
+                    "actual": 8.09,
+                    "feelsLike": 6.51
                 },
                 "pressure": 1016,
-                "humidity": 93,
-                "visibility": 10000,
-                "windSpeed": 2.76,
-                "windDirection": 40,
+                "humidity": 100,
+                "visibility": 4000,
+                "windSpeed": 2.57,
+                "windDirection": 360,
                 "sunrise": 1796682817,
                 "sunset": 1796717611
             }
