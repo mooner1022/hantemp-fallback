@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-08T04:19:05.601148642Z",
+    "updatedAt": "2026-12-08T05:00:05.815586179Z",
     "dataCount": 4,
     "temperatures": [
         {
@@ -7,20 +7,20 @@
             "temperature": 9.1,
             "measuredAt": "2026-12-08T04:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
                     "actual": 7.01,
-                    "feelsLike": 4.86
+                    "feelsLike": 4.27
                 },
                 "pressure": 1016,
                 "humidity": 100,
-                "visibility": 6000,
-                "windSpeed": 3.09,
-                "windDirection": 350,
+                "visibility": 3000,
+                "windSpeed": 4.12,
+                "windDirection": 340,
                 "sunrise": 1796682860,
-                "sunset": 1796717648
+                "sunset": 1796717649
             }
         },
         {
@@ -28,20 +28,20 @@
             "temperature": 11.3,
             "measuredAt": "2026-12-08T04:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
-                "icon": "10d",
+                "code": 701,
+                "description": "박무",
+                "icon": "50d",
                 "temperature": {
-                    "actual": 7.01,
-                    "feelsLike": 5.24
+                    "actual": 7.96,
+                    "feelsLike": 6.76
                 },
                 "pressure": 1016,
-                "humidity": 92,
-                "visibility": 10000,
-                "windSpeed": 2.56,
-                "windDirection": 32,
+                "humidity": 100,
+                "visibility": 4000,
+                "windSpeed": 2.06,
+                "windDirection": 350,
                 "sunrise": 1796682826,
-                "sunset": 1796717599
+                "sunset": 1796717598
             }
         },
         {
@@ -49,18 +49,18 @@
             "temperature": 13.5,
             "measuredAt": "2026-12-08T04:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 8.95,
-                    "feelsLike": 7.52
+                    "actual": 8.09,
+                    "feelsLike": 6.91
                 },
                 "pressure": 1016,
-                "humidity": 93,
-                "visibility": 10000,
-                "windSpeed": 2.58,
-                "windDirection": 37,
+                "humidity": 100,
+                "visibility": 4000,
+                "windSpeed": 2.06,
+                "windDirection": 350,
                 "sunrise": 1796682817,
                 "sunset": 1796717611
             }
@@ -70,18 +70,18 @@
             "temperature": 13.2,
             "measuredAt": "2026-12-08T03:00:00Z",
             "weather": {
-                "code": 501,
-                "description": "보통 비",
+                "code": 500,
+                "description": "실 비",
                 "icon": "10d",
                 "temperature": {
-                    "actual": 8.95,
-                    "feelsLike": 7.52
+                    "actual": 8.09,
+                    "feelsLike": 6.91
                 },
                 "pressure": 1016,
-                "humidity": 93,
-                "visibility": 10000,
-                "windSpeed": 2.58,
-                "windDirection": 37,
+                "humidity": 100,
+                "visibility": 4000,
+                "windSpeed": 2.06,
+                "windDirection": 350,
                 "sunrise": 1796682817,
                 "sunset": 1796717611
             }
