@@ -1,24 +1,24 @@
 {
-    "updatedAt": "2026-12-15T18:00:04.689774025Z",
+    "updatedAt": "2026-12-15T19:00:05.189514163Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
             "temperature": 8.4,
-            "measuredAt": "2026-12-15T17:00:00Z",
+            "measuredAt": "2026-12-15T18:00:00Z",
             "weather": {
                 "code": 804,
                 "description": "온흐림",
                 "icon": "04n",
                 "temperature": {
                     "actual": 7.06,
-                    "feelsLike": 4.92
+                    "feelsLike": 4.61
                 },
                 "pressure": 1028,
                 "humidity": 65,
                 "visibility": 10000,
-                "windSpeed": 3.09,
-                "windDirection": 100,
+                "windSpeed": 3.6,
+                "windDirection": 110,
                 "sunrise": 1797374418,
                 "sunset": 1797408920
             }
@@ -26,22 +26,43 @@
         {
             "site": "JUNGNANGCHEON",
             "temperature": 10.7,
-            "measuredAt": "2026-12-15T17:00:00Z",
+            "measuredAt": "2026-12-15T18:00:00Z",
             "weather": {
                 "code": 803,
                 "description": "튼구름",
                 "icon": "04n",
                 "temperature": {
-                    "actual": 6.08,
-                    "feelsLike": 4.57
+                    "actual": 7.02,
+                    "feelsLike": 5.67
                 },
                 "pressure": 1028,
-                "humidity": 65,
+                "humidity": 61,
                 "visibility": 10000,
                 "windSpeed": 2.06,
-                "windDirection": 180,
+                "windDirection": 190,
                 "sunrise": 1797374384,
                 "sunset": 1797408872
+            }
+        },
+        {
+            "site": "TANCHEON",
+            "temperature": 13.4,
+            "measuredAt": "2026-12-15T18:00:00Z",
+            "weather": {
+                "code": 803,
+                "description": "튼구름",
+                "icon": "04n",
+                "temperature": {
+                    "actual": 7.03,
+                    "feelsLike": 5.68
+                },
+                "pressure": 1028,
+                "humidity": 61,
+                "visibility": 10000,
+                "windSpeed": 2.06,
+                "windDirection": 190,
+                "sunrise": 1797374374,
+                "sunset": 1797408885
             }
         },
         {
@@ -53,35 +74,14 @@
                 "description": "튼구름",
                 "icon": "04n",
                 "temperature": {
-                    "actual": 6.06,
-                    "feelsLike": 4.54
+                    "actual": 7.03,
+                    "feelsLike": 5.68
                 },
                 "pressure": 1028,
-                "humidity": 65,
+                "humidity": 61,
                 "visibility": 10000,
                 "windSpeed": 2.06,
-                "windDirection": 180,
-                "sunrise": 1797374374,
-                "sunset": 1797408885
-            }
-        },
-        {
-            "site": "TANCHEON",
-            "temperature": 13.3,
-            "measuredAt": "2026-12-15T16:00:00Z",
-            "weather": {
-                "code": 803,
-                "description": "튼구름",
-                "icon": "04n",
-                "temperature": {
-                    "actual": 6.06,
-                    "feelsLike": 4.54
-                },
-                "pressure": 1028,
-                "humidity": 65,
-                "visibility": 10000,
-                "windSpeed": 2.06,
-                "windDirection": 180,
+                "windDirection": 190,
                 "sunrise": 1797374374,
                 "sunset": 1797408885
             }
