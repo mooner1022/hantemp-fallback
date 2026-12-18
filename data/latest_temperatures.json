@@ -1,89 +1,89 @@
 {
-    "updatedAt": "2026-12-18T14:00:09.685364304Z",
+    "updatedAt": "2026-12-18T15:00:09.472440418Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
             "temperature": 7.9,
-            "measuredAt": "2026-12-18T13:00:00Z",
+            "measuredAt": "2026-12-18T14:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
                 "icon": "01n",
                 "temperature": {
-                    "actual": -0.94,
-                    "feelsLike": -5.14
+                    "actual": -1.94,
+                    "feelsLike": -7.11
                 },
                 "pressure": 1033,
-                "humidity": 59,
+                "humidity": 64,
                 "visibility": 10000,
-                "windSpeed": 3.6,
-                "windDirection": 340,
-                "sunrise": 1797547293,
-                "sunset": 1797581759
+                "windSpeed": 4.63,
+                "windDirection": 320,
+                "sunrise": 1797633728,
+                "sunset": 1797668181
             }
         },
         {
             "site": "ANYANGCHEON",
-            "temperature": 8.9,
-            "measuredAt": "2026-12-18T13:00:00Z",
+            "temperature": 9.0,
+            "measuredAt": "2026-12-18T14:00:00Z",
             "weather": {
                 "code": 803,
                 "description": "튼구름",
                 "icon": "04n",
                 "temperature": {
-                    "actual": -0.42,
-                    "feelsLike": -2.3
+                    "actual": -0.66,
+                    "feelsLike": -3.3
                 },
                 "pressure": 1033,
-                "humidity": 51,
+                "humidity": 47,
                 "visibility": 10000,
-                "windSpeed": 1.54,
-                "windDirection": 10,
+                "windSpeed": 2.06,
+                "windDirection": 360,
                 "sunrise": 1797547263,
                 "sunset": 1797581777
             }
         },
         {
             "site": "JUNGNANGCHEON",
-            "temperature": 8.3,
-            "measuredAt": "2026-12-18T13:00:00Z",
+            "temperature": 8.2,
+            "measuredAt": "2026-12-18T14:00:00Z",
             "weather": {
                 "code": 803,
                 "description": "튼구름",
                 "icon": "04n",
                 "temperature": {
-                    "actual": -0.04,
-                    "feelsLike": -1.86
+                    "actual": -0.23,
+                    "feelsLike": -2.8
                 },
-                "pressure": 1032,
-                "humidity": 51,
+                "pressure": 1033,
+                "humidity": 47,
                 "visibility": 10000,
-                "windSpeed": 1.54,
-                "windDirection": 10,
-                "sunrise": 1797547259,
+                "windSpeed": 2.06,
+                "windDirection": 360,
+                "sunrise": 1797547261,
                 "sunset": 1797581710
             }
         },
         {
             "site": "TANCHEON",
-            "temperature": 10.8,
-            "measuredAt": "2026-12-18T13:00:00Z",
+            "temperature": 10.6,
+            "measuredAt": "2026-12-18T14:00:00Z",
             "weather": {
                 "code": 803,
                 "description": "튼구름",
                 "icon": "04n",
                 "temperature": {
-                    "actual": 0.02,
-                    "feelsLike": -1.79
+                    "actual": 0.06,
+                    "feelsLike": -2.46
                 },
                 "pressure": 1033,
-                "humidity": 51,
+                "humidity": 47,
                 "visibility": 10000,
-                "windSpeed": 1.54,
-                "windDirection": 10,
-                "sunrise": 1797547248,
-                "sunset": 1797581724
+                "windSpeed": 2.06,
+                "windDirection": 360,
+                "sunrise": 1797633684,
+                "sunset": 1797668146
             }
         }
     ]
