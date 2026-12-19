@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-19T07:19:02.311648015Z",
+    "updatedAt": "2026-12-19T08:00:17.678728048Z",
     "dataCount": 4,
     "temperatures": [
         {
@@ -11,16 +11,16 @@
                 "description": "맑음",
                 "icon": "01d",
                 "temperature": {
-                    "actual": 0.06,
-                    "feelsLike": -4.92
+                    "actual": 0.01,
+                    "feelsLike": -4.98
                 },
-                "pressure": 1030,
+                "pressure": 1031,
                 "humidity": 37,
                 "visibility": 10000,
                 "windSpeed": 5.14,
                 "windDirection": 340,
-                "sunrise": 1797633728,
-                "sunset": 1797668181
+                "sunrise": 1797633727,
+                "sunset": 1797668183
             }
         },
         {
@@ -28,18 +28,18 @@
             "temperature": 9.6,
             "measuredAt": "2026-12-19T07:00:00Z",
             "weather": {
-                "code": 804,
-                "description": "온흐림",
+                "code": 803,
+                "description": "튼구름",
                 "icon": "04d",
                 "temperature": {
-                    "actual": -0.2,
-                    "feelsLike": -5.26
+                    "actual": 0.57,
+                    "feelsLike": -2.42
                 },
-                "pressure": 1030,
-                "humidity": 30,
+                "pressure": 1031,
+                "humidity": 29,
                 "visibility": 10000,
-                "windSpeed": 5.17,
-                "windDirection": 325,
+                "windSpeed": 2.57,
+                "windDirection": 310,
                 "sunrise": 1797633698,
                 "sunset": 1797668199
             }
@@ -49,20 +49,20 @@
             "temperature": 6.9,
             "measuredAt": "2026-12-19T07:00:00Z",
             "weather": {
-                "code": 804,
-                "description": "온흐림",
+                "code": 803,
+                "description": "튼구름",
                 "icon": "04d",
                 "temperature": {
-                    "actual": 0.01,
-                    "feelsLike": -4.87
+                    "actual": 0.96,
+                    "feelsLike": -1.95
                 },
-                "pressure": 1030,
-                "humidity": 33,
+                "pressure": 1031,
+                "humidity": 29,
                 "visibility": 10000,
-                "windSpeed": 4.95,
-                "windDirection": 323,
-                "sunrise": 1797633694,
-                "sunset": 1797668133
+                "windSpeed": 2.57,
+                "windDirection": 310,
+                "sunrise": 1797633693,
+                "sunset": 1797668132
             }
         },
         {
@@ -70,19 +70,19 @@
             "temperature": 11.3,
             "measuredAt": "2026-12-19T07:00:00Z",
             "weather": {
-                "code": 804,
-                "description": "온흐림",
+                "code": 803,
+                "description": "튼구름",
                 "icon": "04d",
                 "temperature": {
-                    "actual": 1.91,
-                    "feelsLike": -2.46
+                    "actual": 1.09,
+                    "feelsLike": -1.8
                 },
-                "pressure": 1030,
-                "humidity": 32,
+                "pressure": 1031,
+                "humidity": 29,
                 "visibility": 10000,
-                "windSpeed": 4.88,
-                "windDirection": 321,
-                "sunrise": 1797633683,
+                "windSpeed": 2.57,
+                "windDirection": 310,
+                "sunrise": 1797633684,
                 "sunset": 1797668146
             }
         }
