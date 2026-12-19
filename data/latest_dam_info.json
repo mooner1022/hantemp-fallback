@@ -1,18 +1,30 @@
 {
-    "updatedAt": "2026-12-19T08:19:36.431403178Z",
-    "dataCount": 2,
+    "updatedAt": "2026-12-19T09:00:12.685371458Z",
+    "dataCount": 3,
     "damInfos": [
+        {
+            "site": {
+                "name": "대청",
+                "region": "금강",
+                "code": 3008110
+            },
+            "totalDisposal": 69.271,
+            "generatorDisposal": 69.271,
+            "spillwayDisposal": 0.0,
+            "otherDisposal": 0.0,
+            "measuredAt": "2026-12-19T08:00:00Z"
+        },
         {
             "site": {
                 "name": "청평",
                 "region": "한강",
                 "code": 1015310
             },
-            "totalDisposal": 280.1,
-            "generatorDisposal": 280.1,
+            "totalDisposal": 279.26,
+            "generatorDisposal": 279.26,
             "spillwayDisposal": 0.0,
             "otherDisposal": 0.0,
-            "measuredAt": "2026-12-19T07:00:00Z"
+            "measuredAt": "2026-12-19T08:00:00Z"
         },
         {
             "site": {
@@ -20,11 +32,11 @@
                 "region": "한강",
                 "code": 1017310
             },
-            "totalDisposal": 167.2,
-            "generatorDisposal": 167.2,
+            "totalDisposal": 166.75,
+            "generatorDisposal": 166.75,
             "spillwayDisposal": 0.0,
             "otherDisposal": 0.0,
-            "measuredAt": "2026-12-19T07:00:00Z"
+            "measuredAt": "2026-12-19T08:00:00Z"
         }
     ]
 }
