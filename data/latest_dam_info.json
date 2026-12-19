@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-12-19T09:02:13.981732647Z",
-    "dataCount": 3,
+    "updatedAt": "2026-12-19T09:18:56.772056980Z",
+    "dataCount": 5,
     "damInfos": [
         {
             "site": {
@@ -8,11 +8,23 @@
                 "region": "금강",
                 "code": 3008110
             },
-            "totalDisposal": 69.271,
-            "generatorDisposal": 69.271,
+            "totalDisposal": 0.0,
+            "generatorDisposal": 0.0,
             "spillwayDisposal": 0.0,
             "otherDisposal": 0.0,
-            "measuredAt": "2026-12-19T08:00:00Z"
+            "measuredAt": "2026-12-19T09:00:00Z"
+        },
+        {
+            "site": {
+                "name": "안동",
+                "region": "낙동강",
+                "code": 2001110
+            },
+            "totalDisposal": 93.804,
+            "generatorDisposal": 93.804,
+            "spillwayDisposal": 0.0,
+            "otherDisposal": 0.0,
+            "measuredAt": "2026-12-19T09:00:00Z"
         },
         {
             "site": {
@@ -25,6 +37,18 @@
             "spillwayDisposal": 0.0,
             "otherDisposal": 0.0,
             "measuredAt": "2026-12-19T08:00:00Z"
+        },
+        {
+            "site": {
+                "name": "충주",
+                "region": "한강",
+                "code": 1003110
+            },
+            "totalDisposal": 116.075,
+            "generatorDisposal": 116.075,
+            "spillwayDisposal": 0.0,
+            "otherDisposal": 0.0,
+            "measuredAt": "2026-12-19T09:00:00Z"
         },
         {
             "site": {
