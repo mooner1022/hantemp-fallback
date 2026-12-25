@@ -1,15 +1,15 @@
 {
-    "updatedAt": "2026-12-25T20:00:06.306458860Z",
+    "updatedAt": "2026-12-25T21:00:21.214008683Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
-            "temperature": 5.7,
-            "measuredAt": "2026-12-25T19:00:00Z",
+            "temperature": 5.6,
+            "measuredAt": "2026-12-25T20:00:00Z",
             "weather": {
-                "code": 800,
-                "description": "맑음",
-                "icon": "01n",
+                "code": 801,
+                "description": "약간의 구름이 낀 하늘",
+                "icon": "02n",
                 "temperature": {
                     "actual": -10.96,
                     "feelsLike": -17.96
@@ -18,15 +18,15 @@
                 "humidity": 52,
                 "visibility": 10000,
                 "windSpeed": 5.66,
-                "windDirection": 310,
+                "windDirection": 330,
                 "sunrise": 1798238723,
                 "sunset": 1798273188
             }
         },
         {
             "site": "ANYANGCHEON",
-            "temperature": 5.4,
-            "measuredAt": "2026-12-25T19:00:00Z",
+            "temperature": 5.0,
+            "measuredAt": "2026-12-25T20:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
@@ -46,8 +46,8 @@
         },
         {
             "site": "JUNGNANGCHEON",
-            "temperature": 5.7,
-            "measuredAt": "2026-12-25T19:00:00Z",
+            "temperature": 5.3,
+            "measuredAt": "2026-12-25T20:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
@@ -56,7 +56,7 @@
                     "actual": -10.98,
                     "feelsLike": -16.13
                 },
-                "pressure": 1027,
+                "pressure": 1028,
                 "humidity": 37,
                 "visibility": 10000,
                 "windSpeed": 2.57,
@@ -67,8 +67,8 @@
         },
         {
             "site": "TANCHEON",
-            "temperature": 7.7,
-            "measuredAt": "2026-12-25T19:00:00Z",
+            "temperature": 7.4,
+            "measuredAt": "2026-12-25T20:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
@@ -77,7 +77,7 @@
                     "actual": -10.91,
                     "feelsLike": -16.04
                 },
-                "pressure": 1027,
+                "pressure": 1028,
                 "humidity": 37,
                 "visibility": 10000,
                 "windSpeed": 2.57,
