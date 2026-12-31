@@ -1,89 +1,89 @@
 {
-    "updatedAt": "2026-12-31T14:59:59.499179590Z",
+    "updatedAt": "2026-12-31T16:00:00.644928622Z",
     "dataCount": 4,
     "temperatures": [
         {
             "site": "SEONYU",
             "temperature": 4.6,
-            "measuredAt": "2026-12-31T14:00:00Z",
+            "measuredAt": "2026-12-31T15:00:00Z",
             "weather": {
                 "code": 800,
                 "description": "맑음",
                 "icon": "01n",
                 "temperature": {
-                    "actual": -6.94,
-                    "feelsLike": -13.94
+                    "actual": -7.94,
+                    "feelsLike": -14.94
                 },
-                "pressure": 1018,
-                "humidity": 58,
+                "pressure": 1019,
+                "humidity": 57,
                 "visibility": 10000,
-                "windSpeed": 8.75,
+                "windSpeed": 8.23,
                 "windDirection": 300,
-                "sunrise": 1798670810,
-                "sunset": 1798705387
+                "sunrise": 1798757221,
+                "sunset": 1798791832
             }
         },
         {
             "site": "ANYANGCHEON",
-            "temperature": 7.4,
-            "measuredAt": "2026-12-31T14:00:00Z",
+            "temperature": 7.1,
+            "measuredAt": "2026-12-31T15:00:00Z",
             "weather": {
                 "code": 801,
                 "description": "약간의 구름이 낀 하늘",
                 "icon": "02n",
                 "temperature": {
-                    "actual": -6.08,
-                    "feelsLike": -13.08
+                    "actual": -7.18,
+                    "feelsLike": -14.18
                 },
-                "pressure": 1018,
+                "pressure": 1019,
                 "humidity": 49,
                 "visibility": 10000,
-                "windSpeed": 6.17,
+                "windSpeed": 6.69,
                 "windDirection": 310,
-                "sunrise": 1798670779,
-                "sunset": 1798705405
+                "sunrise": 1798757191,
+                "sunset": 1798791849
             }
         },
         {
             "site": "JUNGNANGCHEON",
-            "temperature": 6.3,
-            "measuredAt": "2026-12-31T14:00:00Z",
+            "temperature": 6.0,
+            "measuredAt": "2026-12-31T15:00:00Z",
             "weather": {
                 "code": 801,
                 "description": "약간의 구름이 낀 하늘",
                 "icon": "02n",
                 "temperature": {
-                    "actual": -5.97,
-                    "feelsLike": -12.97
+                    "actual": -6.97,
+                    "feelsLike": -13.97
                 },
                 "pressure": 1018,
                 "humidity": 49,
                 "visibility": 10000,
-                "windSpeed": 6.17,
+                "windSpeed": 6.69,
                 "windDirection": 310,
-                "sunrise": 1798670776,
-                "sunset": 1798705339
+                "sunrise": 1798757187,
+                "sunset": 1798791783
             }
         },
         {
             "site": "TANCHEON",
-            "temperature": 8.9,
-            "measuredAt": "2026-12-31T14:00:00Z",
+            "temperature": 8.3,
+            "measuredAt": "2026-12-31T15:00:00Z",
             "weather": {
                 "code": 801,
                 "description": "약간의 구름이 낀 하늘",
                 "icon": "02n",
                 "temperature": {
-                    "actual": -5.94,
-                    "feelsLike": -12.94
+                    "actual": -6.94,
+                    "feelsLike": -13.94
                 },
-                "pressure": 1018,
+                "pressure": 1019,
                 "humidity": 49,
                 "visibility": 10000,
-                "windSpeed": 6.17,
+                "windSpeed": 6.69,
                 "windDirection": 310,
-                "sunrise": 1798670766,
-                "sunset": 1798705352
+                "sunrise": 1798757177,
+                "sunset": 1798791796
             }
         }
     ]
